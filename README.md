@@ -39,9 +39,7 @@
 | 🕶 [**GoldenSign**](https://github.com/lucky7terry/GoldenSign) | 스마트글래스 기반 실시간 수어 인식 시스템 (졸업 프로젝트) | 스마트글래스, 앱 개발 |
 | 🎓 [**FitMe**](https://github.com/lucky7terry/FitMe_back) | 대학생 맞춤 장학금, 공모전 추천 서비스 (UMC 10기) | 백엔드, 마이페이지 API |
 
-## 📜 Certifications
 
-정보보안기사 · 정보처리기사 · 리눅스마스터 2급 · ADsP
 
 ## 📫 Contact
 
